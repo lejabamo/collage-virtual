@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Arte Contemporáneo</title>
+    <meta name="description" content="Explora nuestra exposición virtual de arte contemporáneo con un diseño minimalista y elegante.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@200;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">GAC.</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#exposicion">Collage</a></li>
+                <li><a href="#expo-virtual">Exposición Virtual</a></li>
+                <li><a href="#proceso">El Proceso Creativo</a></li>
+                <li><a href="#lenguaje">Creación</a></li>
+            </ul>
+            <img src="assets/logo_ut.png" alt="Universidad del Tolima" class="uni-logo">
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Inicio Section -->
+        <section id="inicio" class="hero section">
+            <div class="hero-content reveal">
+                <h1>Identidad y Expresión: <br><span>Galería de Fotografía y Collage</span></h1>
+                <p>Una exploración visual que pone en juego el pensamiento divergente y convergente a través del lenguaje artístico digital.</p>
+                <a href="#exposicion" class="cta-btn">Explorar la Galería</a>
+            </div>
+            <div class="scroll-indicator">
+                <p>Desplazar hacia abajo</p>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <!-- Exposición Section -->
+        <section id="exposicion" class="section dark-section">
+            <div class="container reveal">
+                <h2 class="section-title">Exposición</h2>
+                <div class="gallery-grid collage-grid">
+                    <a href="#jesus" class="gallery-item">
+                        <div class="img-wrapper">
+                            <img src="assets/obras/J1.jpeg" alt="Jesús">
+                        </div>
+                        <div class="item-info">
+                            <h3>Jesús</h3>
+                            <p>Identidad y Facetas</p>
+                        </div>
+                    </a>
+                    <a href="#leonardo" class="gallery-item mt-large">
+                        <div class="img-wrapper">
+                            <img src="assets/obras/L15.jpeg" alt="Leonardo">
+                        </div>
+                        <div class="item-info">
+                            <h3>Leonardo</h3>
+                            <p>Identidad y Facetas</p>
+                        </div>
+                    </a>
+                    <a href="#brayan" class="gallery-item">
+                        <div class="img-wrapper">
+                            <img src="assets/obras/B4.jpeg" alt="Brayan">
+                        </div>
+                        <div class="item-info">
+                            <h3>Brayan</h3>
+                            <p>Identidad y Facetas</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exposición Virtual Section -->
+        <section id="expo-virtual" class="section">
+            <div class="container reveal">
+                <h2 class="section-title">Exposición Virtual</h2>
+                
+                <!-- Jesús Gallery -->
+                <div class="character-gallery" id="jesus">
+                    <h3 class="character-name">Jesús</h3>
+                    <div class="carousel-container">
+                        <div class="carousel-track-wrapper" id="track-jesus">
+                            <div class="carousel-item"><img src="assets/obras/J1.jpeg" alt="Jesús 1"><div class="carousel-overlay"><h3>Jesús I</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J2.jpeg" alt="Jesús 2"><div class="carousel-overlay"><h3>Jesús II</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J3.jpeg" alt="Jesús 3"><div class="carousel-overlay"><h3>Jesús III</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J4.jpeg" alt="Jesús 4"><div class="carousel-overlay"><h3>Jesús IV</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J5.jpeg" alt="Jesús 5"><div class="carousel-overlay"><h3>Jesús V</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J6.jpeg" alt="Jesús 6"><div class="carousel-overlay"><h3>Jesús VI</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J7.jpeg" alt="Jesús 7"><div class="carousel-overlay"><h3>Jesús VII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J8.jpeg" alt="Jesús 8"><div class="carousel-overlay"><h3>Jesús VIII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J9.jpeg" alt="Jesús 9"><div class="carousel-overlay"><h3>Jesús IX</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J10.jpeg" alt="Jesús 10"><div class="carousel-overlay"><h3>Jesús X</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J11.jpeg" alt="Jesús 11"><div class="carousel-overlay"><h3>Jesús XI</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/J12.jpeg" alt="Jesús 12"><div class="carousel-overlay"><h3>Jesús XII</h3><p>Técnica Digital</p></div></div>
+                        </div>
+                        <div class="carousel-nav">
+                            <button class="carousel-btn prev" onclick="moveCarousel('jesus', -1)">←</button>
+                            <button class="carousel-btn next" onclick="moveCarousel('jesus', 1)">→</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leonardo Gallery -->
+                <div class="character-gallery" id="leonardo">
+                    <h3 class="character-name">Leonardo</h3>
+                    <div class="carousel-container">
+                        <div class="carousel-track-wrapper" id="track-leonardo">
+                            <div class="carousel-item"><img src="assets/obras/L1.jpeg" alt="Leonardo 1"><div class="carousel-overlay"><h3>Leonardo I</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L2.jpeg" alt="Leonardo 2"><div class="carousel-overlay"><h3>Leonardo II</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L3.jpeg" alt="Leonardo 3"><div class="carousel-overlay"><h3>Leonardo III</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L4.jpeg" alt="Leonardo 4"><div class="carousel-overlay"><h3>Leonardo IV</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L5.jpeg" alt="Leonardo 5"><div class="carousel-overlay"><h3>Leonardo V</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L6.jpeg" alt="Leonardo 6"><div class="carousel-overlay"><h3>Leonardo VI</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L7.jpeg" alt="Leonardo 7"><div class="carousel-overlay"><h3>Leonardo VII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L8.jpeg" alt="Leonardo 8"><div class="carousel-overlay"><h3>Leonardo VIII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L9.jpeg" alt="Leonardo 9"><div class="carousel-overlay"><h3>Leonardo IX</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L10.jpeg" alt="Leonardo 10"><div class="carousel-overlay"><h3>Leonardo X</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L11.jpeg" alt="Leonardo 11"><div class="carousel-overlay"><h3>Leonardo XI</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L12.jpeg" alt="Leonardo 12"><div class="carousel-overlay"><h3>Leonardo XII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L13.jpeg" alt="Leonardo 13"><div class="carousel-overlay"><h3>Leonardo XIII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L14.jpeg" alt="Leonardo 14"><div class="carousel-overlay"><h3>Leonardo XIV</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/L15.jpeg" alt="Leonardo 15"><div class="carousel-overlay"><h3>Leonardo XV</h3><p>Técnica Digital</p></div></div>
+                        </div>
+                        <div class="carousel-nav">
+                            <button class="carousel-btn prev" onclick="moveCarousel('leonardo', -1)">←</button>
+                            <button class="carousel-btn next" onclick="moveCarousel('leonardo', 1)">→</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brayan Gallery -->
+                <div class="character-gallery" id="brayan">
+                    <h3 class="character-name">Brayan</h3>
+                    <div class="carousel-container">
+                        <div class="carousel-track-wrapper" id="track-brayan">
+                            <div class="carousel-item"><img src="assets/obras/B1.jpeg" alt="Brayan 1"><div class="carousel-overlay"><h3>Brayan I</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B2.jpeg" alt="Brayan 2"><div class="carousel-overlay"><h3>Brayan II</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B3.jpeg" alt="Brayan 3"><div class="carousel-overlay"><h3>Brayan III</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B4.jpeg" alt="Brayan 4"><div class="carousel-overlay"><h3>Brayan IV</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B5.jpeg" alt="Brayan 5"><div class="carousel-overlay"><h3>Brayan V</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B6.jpeg" alt="Brayan 6"><div class="carousel-overlay"><h3>Brayan VI</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B7.jpeg" alt="Brayan 7"><div class="carousel-overlay"><h3>Brayan VII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B8.jpeg" alt="Brayan 8"><div class="carousel-overlay"><h3>Brayan VIII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B9.jpeg" alt="Brayan 9"><div class="carousel-overlay"><h3>Brayan IX</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B10.jpeg" alt="Brayan 10"><div class="carousel-overlay"><h3>Brayan X</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B11.jpeg" alt="Brayan 11"><div class="carousel-overlay"><h3>Brayan XI</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B12.jpeg" alt="Brayan 12"><div class="carousel-overlay"><h3>Brayan XII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B13.jpeg" alt="Brayan 13"><div class="carousel-overlay"><h3>Brayan XIII</h3><p>Técnica Digital</p></div></div>
+                            <div class="carousel-item"><img src="assets/obras/B14.jpeg" alt="Brayan 14"><div class="carousel-overlay"><h3>Brayan XIV</h3><p>Técnica Digital</p></div></div>
+                        </div>
+                        <div class="carousel-nav">
+                            <button class="carousel-btn prev" onclick="moveCarousel('brayan', -1)">←</button>
+                            <button class="carousel-btn next" onclick="moveCarousel('brayan', 1)">→</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="proceso" class="section">
+            <div class="container process-container reveal">
+                <div class="process-text">
+                    <h2 class="section-title">El Proceso Creativo</h2>
+                    <p>La creación no ocurre en el vacío, sino en el espacio donde la mente y la materia interactúan. Nuestro proceso se basa en la deconstrucción de la forma para encontrar la esencia pura de la emoción.</p>
+                    <p>Cada pieza en nuestra galería es el resultado de horas de introspección, bocetos descartados y la búsqueda constante de la perfección estética a través del minimalismo.</p>
+                </div>
+                <div class="process-image">
+                    <img src="assets/creative_process_studio_1778691985441.png" alt="Estudio de artista mostrando el proceso creativo">
+                </div>
+            </div>
+        <!-- El Lenguaje Artístico y la Creación Section -->
+        <section id="lenguaje" class="section dark-section">
+            <div class="container reveal">
+                <h2 class="section-title">El Lenguaje Artístico y la Creación</h2>
+                <div class="artist-section">
+                    <div class="artist-image">
+                        <img src="assets/artist_profile_portrait_1778692480737.png" alt="Perfil del Artista">
+                    </div>
+                    <div class="artist-text">
+                        <p>El arte no es simplemente una cuestión de apreciación estética; es un esfuerzo constante de exploración y descubrimiento. A través de la creación, aprendemos que cada equivocación es, en realidad, una lección que nos permite desarrollar un pensamiento crítico más profundo.</p>
+                        <p>Es en este proceso iterativo donde logramos forjar nuestra propia identidad, utilizando el lenguaje artístico digital como una herramienta para manifestar nuestra visión única del mundo. La creación artística nos invita a cuestionar, a sentir y, sobre todo, a evolucionar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Galería de Arte Contemporáneo (GAC). Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
